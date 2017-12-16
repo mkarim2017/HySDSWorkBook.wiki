@@ -15,4 +15,10 @@ To access the Facet Search,go to the following address in your web browser:
 https://<grq_instance_ip>/search/
 
 
+Login Page
+
+If you are not not already logged in, this is the first page you will see.
+![](images/grq_facet_login.png)
+
+
  

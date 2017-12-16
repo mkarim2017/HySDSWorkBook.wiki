@@ -1,6 +1,6 @@
 # Introduction
 
-GRQ Facet search provides Web Interface for user to search for , view existing , create jobs etc
+Tosca (GRQ) Facet search provides Web Interface for user to search for , view existing , create jobs etc
 
 # How to Access
 

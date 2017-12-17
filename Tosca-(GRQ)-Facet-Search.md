@@ -24,6 +24,26 @@ If you are not not already logged in, this is the first page you will see.
 Input your username and password and hit log in.
 
 ## Dataset Main Dashboard
+After logging in user gets the main dashboard where all the ingested datasets are listed and displayed. It gives user option to run advanced queries on the datasets using the links listed in the left panel
+
+![](images/tosca_facet_dataset1.png)
+
+In the left panel user can see information about the ingested datasets and they can browse, query and view details about the datasets based on:
+* type
+* dataset
+* dataset version
+* start date
+* continent
+* country
+* region
+* subregion
+* city
+* level
+
+User can also sort based on count or create OR rules and select Range for the query. For example, if I want to get the ....
+
+
+
 
 
 

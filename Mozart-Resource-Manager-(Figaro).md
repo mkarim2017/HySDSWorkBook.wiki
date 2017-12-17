@@ -29,26 +29,29 @@ After logging in user gets the main dashboard where all the ingested datasets ar
 ![](images/figaro_dashboard1.png)
 
 In the left panel user can see information about the ingested datasets and they can browse, query and view details about the datasets based on:
+* error
+* resource
+* tag
+* status
 * type
-* dataset
-* dataset version
-* start date
-* continent
-* country
-* region
-* subregion
-* city
-* level
+* container
+* uuid
+* payload id
+* virtual
+* instance type
+* availability zone
+* processor
+* swap size
+* worker
+* exit code
 
 User can also sort based on count or create OR rules and select Range for the query. For example, if I want to get the ....
 
 ## Other Functionalities:
 
-![](images/tosca_facet_search_button1.png)
+![](images/figaro_buttons1.png)
 
 User can refresh the dashboard by clicking on 'x' button.
-
-![](images/figaro_buttons1.png)
 
 Generally each page shows 10 data. If the number of data is more than 10, user can use 'next' and 'back' button to browse through data.
 

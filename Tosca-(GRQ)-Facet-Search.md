@@ -1,6 +1,6 @@
 # Introduction
 
-Tosca (GRQ) Facet search provides Web Interface for user to search for , view existing , create jobs etc
+Tosca (GRQ) Facet search provides Web Interface for user to search for any dataset that have been ingested by HySDS system, browse/sort/count them based on type,  create jobs etc
 
 # How to Access
 
@@ -18,7 +18,10 @@ https://<grq_instance_ip>/search/
 Login Page
 
 If you are not not already logged in, this is the first page you will see.
+
 ![](images/grq_facet_login.png)
+
+Input your username and password 
 
 
  

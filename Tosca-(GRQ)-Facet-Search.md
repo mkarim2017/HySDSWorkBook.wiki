@@ -1,12 +1,13 @@
 # Introduction
 
-Tosca (GRQ) Facet search provides Web Interface for user to search for any dataset that have been ingested by HySDS system, browse/sort/count them based on type,  create jobs etc
+Tosca (GRQ) Facet search provides Web Interface for user to search for any dataset that have been ingested by HySDS system. User can browse/sort/count/filter the datasets and get visual details based on different fields.
 
 # How to Access
 
-
 To access the Facet Search, go to the following address in your web browser:
+```
 https://<grq_instance_ip>/search/
+```
 
 To be able to access the Facet Search:
 * Tosca must be running. 
@@ -24,13 +25,13 @@ If you are not not already logged in, this is the first page you will see.
 Input your username and password and hit log in.
 
 ## Dataset Main Dashboard
-After logging in user gets the main dashboard where all the ingested datasets are listed and displayed. It gives user option to run advanced queries on the datasets using the links listed in the left panel
+After logging in user gets the main dashboard where all the ingested datasets are listed and displayed. It gives user option to run advanced queries on the datasets using the links listed in the left panel.
 
 ![](images/tosca_facet_dataset1.png)
 
 In the left panel user can see information about the ingested datasets and they can browse, query and view details about the datasets based on:
-* type
-* dataset
+* type: datasets based on products. Selecting this link will show details about all the data belongs to that product.
+* dataset: for selecting data for one or more particular datasets
 * dataset version
 * start date
 * continent

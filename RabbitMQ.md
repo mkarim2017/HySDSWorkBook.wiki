@@ -17,14 +17,32 @@ https://github.com/hysds/hysds-framework/wiki/Cluster-Setup
 
 If you are not not already logged in, this is the first page you will see.
 
-![](images/grq_facet_login.png)
+![](images/RabbitMQ_login.png)
 
 Input your username and password and hit log in.
 
 ## Dataset Main Dashboard
 After logging in user gets the main dashboard where all the ingested datasets are listed and displayed. It gives user option to run advanced queries on the datasets using the links listed in the left panel.
 
-![](images/tosca_facet_dataset1.png)
+![](images/RabbitMQ_queue_all.png)
+
+![](images/RabbitMQ_queue_details.png)
+
+
+![](images/RabbitMQ_Add_queue.png)
+
+![](images/RabbitMQ_Queue_dataset_processed.png)
+
+
+![](images/RabbitMQ_channels_all.png)
+
+![](images/RabbitMQ_channel_details.png)
+
+![](images/RabbitMQ_connections_all.png)
+
+![](images/RabbitMQ_connection_details.png)
+
+![](images/RabbitMQ_exchanges_all.png)
 
 In the left panel user can see information about the ingested datasets and they can browse, query and view details about the datasets based on:
 * type: datasets based on products. Selecting this link will show details about all the data belongs to that product.

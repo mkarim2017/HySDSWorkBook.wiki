@@ -19,28 +19,48 @@ If you are not not already logged in, this is the first page you will see.
 
 ![](images/RabbitMQ_login.png)
 
-Input your username and password and hit log in.
+Input your username and password and hit log in. 
 
-## Dataset Main Dashboard
-After logging in user gets the main dashboard where all the ingested datasets are listed and displayed. It gives user option to run advanced queries on the datasets using the links listed in the left panel.
+## RabbitMQ Main Dashboard
+After logging in user gets the main dashboard where overview of the all the queues including statistical data is available.
+![](images/RabbitMQ_Overview.png)
+
+User can select specific tabs to get details information of that topic. 
+
+## RabbitMQ Queues
 
 ![](images/RabbitMQ_queue_all.png)
 
+User can click on specific Queue to get detail info about the Queue
+
 ![](images/RabbitMQ_queue_details.png)
 
+User can also can add a new queue, by selecting "Add Queue" button:
 
 ![](images/RabbitMQ_Add_queue.png)
 
+Dataset processed:
+
 ![](images/RabbitMQ_Queue_dataset_processed.png)
 
+## RabbitMQ Channels:
 
 ![](images/RabbitMQ_channels_all.png)
 
+User can select any channel to get details about the channel:
+
 ![](images/RabbitMQ_channel_details.png)
+
+
+## RabbitMQ Connections
 
 ![](images/RabbitMQ_connections_all.png)
 
+User can select any connection to get details about the connection:
+
 ![](images/RabbitMQ_connection_details.png)
+
+#RabbitMQ Exchanges
 
 ![](images/RabbitMQ_exchanges_all.png)
 

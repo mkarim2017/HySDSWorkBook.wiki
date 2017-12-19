@@ -44,35 +44,3 @@ After logging in user gets the main dashboard where all the ingested datasets ar
 
 ![](images/RabbitMQ_exchanges_all.png)
 
-In the left panel user can see information about the ingested datasets and they can browse, query and view details about the datasets based on:
-* type: datasets based on products. Selecting this link will show details about all the data belongs to that product.
-* dataset: for selecting data for one or more particular datasets
-* dataset version
-* start date
-* continent
-* country
-* region
-* subregion
-* city
-* level
-
-User can also sort based on count or create OR rules and select Range for the query. For example, if I want to get the ....
-
-## Other Functionalities:
-
-![](images/tosca_facet_search_button1.png)
-
-User can refresh the dashboard by clicking on 'x' button.
-
-![](images/tosca_facet_button.png)
-
-Generally each page shows 10 data. If the number of data is more than 10, user can use 'next' and 'back' button to browse through data.
-
-### Trigger Rules
-
-![](images/tosca_facet_trigger_rules.png)
-
-### On Demand
-
-![](images/tosca_facet_on_demand.png)
-
